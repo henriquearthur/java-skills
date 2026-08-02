@@ -2,30 +2,18 @@
 
 [![skills.sh](https://skills.sh/b/henriquearthur/java-skills)](https://skills.sh/henriquearthur/java-skills)
 
-Focused, open-source skills for coding agents working with modern Java.
+Open-source skills for coding agents working with modern Java. Each skill is a
+focused Markdown guide for applying a modern Java API or development workflow.
 
-Each skill is a small Markdown guide that helps an agent choose and apply a
-modern Java API or development workflow. The skills are harness-agnostic and
-can be used with Codex, Claude Code, and other agents that read Markdown
-instructions.
+## Install
 
-## Quickstart
-
-Install the repository with the [skills.sh](https://skills.sh) CLI:
+Install with the [skills.sh](https://skills.sh) CLI:
 
 ```bash
 npx skills@latest add henriquearthur/java-skills
 ```
 
-Choose the skills and agents to install when prompted. To install a single
-skill, pass its name to the CLI or copy the directory manually:
-
-```bash
-cp -R skills/java/java-collections ~/.codex/skills/java-collections
-```
-
-Use `~/.claude/skills` for Claude Code, `~/.codex/skills` for Codex, or a
-project-local skills directory when you want to scope a skill to one project.
+Choose the skills and agents to install when prompted.
 
 ## Skills
 
@@ -60,10 +48,12 @@ renaming a skill, and run the validator before opening a pull request.
 node scripts/validate-skills.mjs
 ```
 
+## Credits
+
+The old/new Java pattern content comes from
+[Java Evolved](https://github.com/javaevolved/javaevolved.github.io). This
+repository adapts that content into reusable skills for coding agents.
+
 ## License
 
 [MIT](./LICENSE) — use, adapt, and share these skills freely.
-
-Inspired by [mattpocock/skills](https://github.com/mattpocock/skills) and
-shaped by the sibling [skills](https://github.com/henriquearthur/skills)
-repository.
