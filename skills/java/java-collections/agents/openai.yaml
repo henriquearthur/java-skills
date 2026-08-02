@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Collections"
+  short_description: "Modernize Java collections APIs"
+  default_prompt: "Use $java-collections to modernize collection creation, copying, and iteration with List.of, Map.of, Set.of, SequencedCollection, and related APIs."

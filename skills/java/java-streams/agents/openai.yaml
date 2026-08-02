@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Streams"
+  short_description: "Modernize Java Streams and Optional"
+  default_prompt: "Use $java-streams to modernize stream pipelines and Optional usage with gatherers, mapMulti, and related APIs."

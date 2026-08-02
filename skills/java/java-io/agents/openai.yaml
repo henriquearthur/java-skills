@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java I/O"
+  short_description: "Modernize Java I/O and HTTP APIs"
+  default_prompt: "Use $java-io to modernize file I/O, streams, and HTTP clients with Files, Path, and HttpClient."

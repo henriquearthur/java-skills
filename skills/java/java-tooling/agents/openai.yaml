@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Tooling"
+  short_description: "Modern Java developer tooling"
+  default_prompt: "Use $java-tooling for JShell, single-file execution, JFR, AOT, JUnit 6, and related Java developer tools."

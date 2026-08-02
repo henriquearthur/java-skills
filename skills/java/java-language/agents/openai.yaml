@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Language"
+  short_description: "Modern Java language features"
+  default_prompt: "Use $java-language to apply modern Java language features: records, sealed classes, pattern matching, switch expressions, and related APIs."

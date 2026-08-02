@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Strings"
+  short_description: "Modernize Java String APIs"
+  default_prompt: "Use $java-strings to modernize string handling with isBlank, strip, formatted, lines, and related APIs."

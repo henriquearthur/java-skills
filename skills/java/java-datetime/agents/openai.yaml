@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Date and Time"
+  short_description: "Modernize Java date and time APIs"
+  default_prompt: "Use $java-datetime to work with java.time, format dates, and migrate off Date, Calendar, and SimpleDateFormat."

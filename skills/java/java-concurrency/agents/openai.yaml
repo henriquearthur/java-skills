@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Concurrency"
+  short_description: "Modernize Java concurrency APIs"
+  default_prompt: "Use $java-concurrency to write or modernize concurrent Java code with virtual threads, structured concurrency, scoped values, and CompletableFuture."

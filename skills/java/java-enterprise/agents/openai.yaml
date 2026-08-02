@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Enterprise"
+  short_description: "Modernize Jakarta EE and Spring code"
+  default_prompt: "Use $java-enterprise to modernize Jakarta EE / Spring applications with CDI, JPA, Jakarta Data, REST, and related APIs."

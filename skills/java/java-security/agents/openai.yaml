@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Security"
+  short_description: "Modernize Java security and crypto APIs"
+  default_prompt: "Use $java-security to implement secure random, KDF, PEM, TLS, and related Java security APIs."

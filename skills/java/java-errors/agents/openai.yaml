@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Errors"
+  short_description: "Modernize Java error and null handling"
+  default_prompt: "Use $java-errors to modernize exception handling, null checks, and Optional usage in Java."
